@@ -3,16 +3,24 @@ title: Frontier Destiny
 category: games
 coverImage: /resources/frontier_destiny.png
 date: 2026-06-18
-description: A sci-fi game about making a new home on the frontier
+description: A first-person shooter about building towers against hordes of infestation
 ---
 
 <div class="video-embed">
   <iframe src="https://www.youtube.com/embed/KTrv7VgBpPE" title="Frontier Destiny trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-![Frontier Destiny cover art](/resources/frontier_destiny.png)
+Message to Striker-623.
 
-Frontier Destiny is a small sci-fi game about landing somewhere new and trying to make the best of it. Space, survival, and destiny — pretty dramatic name, but that's the vibe.
+The Corporation has located a previously undiscovered planet, EX-771, untapped and unclaimed. Striker, prepare for deployment. Expect futile resistance.
+
+Immerse yourself in a first-person shooter where you need to build towers to defend against hordes of infestation, while exploring the expansive zones to locate essential resources and upgrades.
+
+- Unlock and use varied weaponry
+- Establish robust defenses
+- Engage diverse enemy variants
+
+Glory to the corporation.
 
 [Play it on itch.io →](https://bacen.itch.io/frontier-destiny)
 
@@ -20,4 +28,4 @@ Frontier Destiny is a small sci-fi game about landing somewhere new and trying t
 
 # Behind the build
 
-This was a fun one to document because I got to lean into the space frontier aesthetic. The cover art and trailer do a lot of the heavy lifting here, so I wanted the page to stay simple and just point people straight to the game.
+I focused mostly on the technical art side — handling the world, terrain, tower models, and ensuring that the game runs smoothly while it looks and feels good. UI work too.
