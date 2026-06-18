@@ -1,7 +1,7 @@
 ---
 title: The Grind
 category: software
-coverImage: /resources/the_grind.png
+coverImage: /resources/the_grind_card.webp
 date: 2024-01-01
 highlight: High School Database Project
 description: Task manager and habit tracker app

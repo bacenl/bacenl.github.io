@@ -1,7 +1,7 @@
 ---
 title: Show Him The Light
 category: games
-coverImage: /resources/show_him_the_light.png
+coverImage: /resources/show_him_the_light_card.webp
 date: 2018-07-01
 description: Story RPG made with Unity
 highlight: Top Mobile Game — Singapore Game Creation Competition 2018

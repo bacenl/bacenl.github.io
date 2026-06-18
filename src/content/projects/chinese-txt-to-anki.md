@@ -1,7 +1,7 @@
 ---
 title: Chinese .txt to .apkg (Anki)
 category: software
-coverImage: /resources/chinese_txt_to_anki.png
+coverImage: /resources/chinese_txt_to_anki_card.webp
 date: 2025-10-24
 highlight: Personal use to learn Chinese
 description: Convert list of Chinese words to effectivee Anki cards

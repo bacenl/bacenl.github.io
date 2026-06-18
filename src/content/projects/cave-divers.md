@@ -1,7 +1,7 @@
 ---
 title: Cave Diver
 category: games
-coverImage: /resources/cave_diver.png
+coverImage: /resources/cave_diver_card.webp
 date: 2024-07-01
 description: Puzzle-platformer made with Godot
 highlight: 2nd Prize — Century Games Game Jam 2024

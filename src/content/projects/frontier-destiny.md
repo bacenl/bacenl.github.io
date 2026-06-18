@@ -1,7 +1,7 @@
 ---
 title: Frontier Destiny
 category: games
-coverImage: /resources/frontier_destiny.png
+coverImage: /resources/frontier_destiny_card.webp
 date: 2026-06-18
 description: A first-person shooter about building towers against hordes of infestation
 ---

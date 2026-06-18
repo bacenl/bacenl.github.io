@@ -1,7 +1,7 @@
 ---
 title: Portrait-le
 category: games
-coverImage: /resources/portrait-le.png
+coverImage: /resources/portrait-le_card.webp
 date: 2025-04-20
 description: Portrait Wordle made with Unity
 highlight: Century Games Game Jam 2025

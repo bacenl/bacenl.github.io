@@ -1,6 +1,6 @@
 ---
 title: Drop the Baby
-coverImage: /resources/drop_the_baby.png
+coverImage: /resources/drop_the_baby_card.webp
 category: games
 date: 2026-01-17
 description: A small fun game made with Godot :)

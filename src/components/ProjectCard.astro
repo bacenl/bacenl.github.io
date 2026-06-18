@@ -5,9 +5,10 @@ interface Props {
   highlight?: string;
   coverImage: string;
   href: string;
+  priority?: boolean;
 }
 
-const { title, description, highlight, coverImage, href } = Astro.props;
+const { title, description, highlight, coverImage, href, priority = false } = Astro.props;
 ---
 <li class="works-list-item">
   <a class="works-list-item-link" href={href}>
@@ -16,8 +17,11 @@ const { title, description, highlight, coverImage, href } = Astro.props;
         class="works-list-item-img"
         src={coverImage}
         alt={title}
-        loading="lazy"
+        loading={priority ? 'eager' : 'lazy'}
         decoding="async"
+        fetchpriority={priority ? 'high' : 'auto'}
+        width="300"
+        height="150"
       />
     </div>
     <div class="works-list-item-block2">

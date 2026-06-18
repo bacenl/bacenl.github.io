@@ -13,13 +13,14 @@ const projects = (await getCollection('projects'))
     <h1 class="header-h1">PROJECTS</h1>
     <ProjectsNav />
     <ul class="works-list">
-      {projects.map((p) => (
+      {projects.map((p, i) => (
         <ProjectCard
           title={p.data.title}
           description={p.data.description}
           highlight={p.data.highlight}
           coverImage={p.data.coverImage}
           href={`/projects/${p.slug}`}
+          priority={i < 2}
         />
       ))}
     </ul>

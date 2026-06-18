@@ -1,7 +1,7 @@
 ---
 title: Doodle Days
 category: games
-coverImage: /resources/doodle_days.png
+coverImage: /resources/doodle_days_card.webp
 date: 2024-09-17
 description: Doodling Game made with Godot
 highlight: NUS GDG Game Jam

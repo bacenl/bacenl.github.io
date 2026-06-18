@@ -1,7 +1,7 @@
 ---
 title: Gradbook Design
 category: design
-coverImage: /resources/gradbook.png
+coverImage: /resources/gradbook_card.webp
 date: 2022-01-01
 description: UI/UX design for a high school yearbook
 ---
